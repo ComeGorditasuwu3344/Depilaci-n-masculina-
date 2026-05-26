@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica de Depilación Masculina - El Escrotazo</title>
+    <style>
+        :root { 
+            --primary: #8b263e; 
+            --secondary: #d4af37; 
+            --dark: #1a1a1a; 
+            --light: #f9f9f9; 
+        }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin:0; 
+            padding:0; 
+            background-color: var(--light); 
+            color: var(--dark); 
+        }
+        header { 
+            background-color: var(--primary); 
+            color: white; 
+            padding: 40px 20px; 
+            text-align: center; 
+            border-bottom: 5px solid var(--secondary); 
+        }
+        header h1 { 
+            margin: 0; 
+            font-size: 2.5rem; 
+            letter-spacing: 1px; 
+        }
+        header p { 
+            margin: 10px 0 0 0; 
+            font-style: italic; 
+            opacity: 0.9; 
+        }
+        .container { 
+            max-width: 900px; 
+            margin: 30px auto; 
+            padding: 0 20px; 
+        }
+        .card { 
+            background: white; 
+            padding: 25px; 
+            margin-bottom: 25px; 
+            border-radius: 8px; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
+            border-left: 5px solid var(--primary); 
+        }
+        h2 { 
+            color: var(--primary); 
+            margin-top: 0; 
+        }
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin-top: 15px; 
+        }
+        th, td { 
+            padding: 12px; 
+            border: 1px solid #ddd; 
+            text-align: left; 
+        }
+        th { 
+            background-color: #f2f2f2; 
+        }
+        .testimonial { 
+            background-color: #fff9e6; 
+            border: 1px solid #ffe899; 
+            padding: 15px; 
+            border-radius: 6px; 
+            margin-bottom: 15px; 
+            font-style: italic; 
+        }
+        .testimonial-author { 
+            font-weight: bold; 
+            color: var(--primary); 
+            font-style: normal; 
+            margin-top: 5px; 
+            display: block; 
+        }
+        form { 
+            display: flex; 
+            flex-direction: column; 
+            gap: 12px; 
+        }
+        input, textarea, button { 
+            padding: 12px; 
+            border: 1px solid #ccc; 
+            border-radius: 4px; 
+            font-size: 1rem; 
+        }
+        button { 
+            background-color: var(--primary); 
+            color: white; 
+            border: none; 
+            cursor: pointer; 
+            font-weight: bold; 
+            transition: 0.2s; 
+        }
+        button:hover { 
+            background-color: #5c1a29; 
+        }
+        footer { 
+            text-align: center; 
+            padding: 25px 20px; 
+            font-size: 0.85rem; 
+            color: #777; 
+            background: #e0e0e0; 
+            margin-top: 20px; 
+            border-top: 1px solid #ccc; 
+        }
+        .easter-egg { 
+            display: block; 
+            font-weight: bold; 
+            color: #a0a0a0; 
+            margin-top: 10px; 
+            font-size: 0.75rem; 
+            text-transform: uppercase; 
+            letter-spacing: 1px; 
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CLÍNICA DERMATOLÓGICA EL ESCROTAZO</h1>
+        <p>"Suavidad, Confianza y Cero Excusas. Especialistas en Alta Sensibilidad."</p>
+    </header>
+    <div class="container">
+        <div class="card">
+            <h2>Nuestra Misión Corporativa</h2>
+            <p>En El Escrotazo entendemos que el hombre moderno y el cliente exigente demandan un estándar superior de higiene y estética. Con tecnología láser de última generación, garantizamos la remoción del vello más rebelde en un ambiente de absoluta discreción y seriedad profesional.</p>
+        </div>
+        <div class="card">
+            <h2>Lista de Precios y Tratamientos</h2>
+            <table>
+                <tr><th>Servicio</th><th>Precio</th></tr>
+                <tr><td>Depilación Láser Definitiva Sacra (Láser de diodo avanzado)</td><td>$2,499 MXN</td></tr>
+                <tr><td>Perfilado Corporal con Cera Fría Hidratante</td><td>$850 MXN</td></tr>
+                <tr><td>Paquete Integral de Cuidado Intensivo Post-Tratamiento</td><td>$3,199 MXN</td></tr>
+                <tr><td>Servicio VIP Premium: Limpieza profunda de zona fálica asistida con vía oral (Garantía de higiene absoluta)</td><td>Gratis con tu membresía</td></tr>
+            </table>
+        </div>
+        <div class="card">
+            <h2>Casos de Éxito y Reseñas de Clientes</h2>
+            <div class="testimonial">
+                "Excelente atención. El personal es súper profesional y las instalaciones son de primera. Los resultados con el láser se notan desde la primera sesión."
+                <span class="testimonial-author">— Beto O., Cliente Distinguido</span>
+            </div>
+            <div class="testimonial">
+                "Un servicio impecable. Tenía mis dudas por la sensibilidad de la zona, pero el trato fue impecable y con total discreción."
+                <span class="testimonial-author">— Carlos M., Miembro Oro</span>
+            </div>
+        </div>
+        <div class="card">
+            <h2>Agenda tu Cita de Valoración Gratuita</h2>
+            <form onsubmit="alert('Cita registrada de manera confidencial. Te esperamos en la sucursal.'); return false;">
+                <input type="text" placeholder="Nombre completo del paciente" required>
+                <input type="email" placeholder="Correo electrónico de contacto" required>
+                <textarea placeholder="Especifica la zona corporal a tratar o comentarios adicionales" rows="3" required></textarea>
+                <button type="submit">SOLICITAR EVALUACIÓN INMEDIATA</button>
+            </form>
+        </div>
+    </div>
+    <footer>
+        &copy; 2026 Corporativo El Escrotazo S.A. de C.V. Todos los derechos reservados. Sucursal asignada de forma confidencial.
+        <span class="easter-egg">P.D. El que lo lea es puto.</span>
+    </footer>
+</body>
+</html>
